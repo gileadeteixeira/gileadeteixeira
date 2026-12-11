@@ -2,8 +2,6 @@
 
 Mobile developer from Brazil, building and maintaining Flutter apps for Android and iOS. I enjoy turning designs into useful features, solving practical problems, and taking apps from development through release.
 
-At App2Sales, I work with mobile apps for content creators, including app integrations, white-label configurations, and production releases.
-
 ## Skills and tools
 
 ### Mobile development
@@ -26,18 +24,6 @@ BLoC, GetIt, Dio, REST APIs, Firebase Cloud Messaging, authentication, Sentry, a
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 
 CI workflows, build configurations, and releases to Google Play and the App Store.
-
-## Selected App2Sales projects
-
-- **Cante** - Organizes worship team schedules and repertoires. [Google Play](https://play.google.com/store/apps/details?id=cante.praise.app)
-- **Instituto Hesed** - Bible reading plans and prayer reminders. [App Store](https://apps.apple.com/us/app/instituto-hesed/id1624975006)
-- **Guerrilha Way** - Personal development classes and content. [Google Play](https://play.google.com/store/apps/details?id=com.wrl.guerrilha_way)
-- **Looma** - Business platform for creators and educators. [App Store](https://apps.apple.com/us/app/looma/id6756427594)
-- **Padre Alex** - Prayers, audio programs, and faith content. [Google Play](https://play.google.com/store/apps/details?id=com.a2s.padrealex.app)
-
-## GitHub activity
-
-[![GitHub contribution calendar](https://ghchart.rshah.org/02569B/gileadeteixeira)](https://github.com/gileadeteixeira#contribution-activity)
 
 ## Connect
 
